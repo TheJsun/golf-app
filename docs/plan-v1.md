@@ -12,6 +12,8 @@ Capture (auto, DTL) → instant replay with overlay → one focus fault with cue
 
 Risky things go first, so failures show up in week 1, not week 7.
 
+Tracking: GitHub issues and milestones cover only the next two weeks. At the end of each week, issues for the following week are created from this table. This doc stays the source of truth for the whole plan, and go / no-go checks are issues labelled `gate`.
+
 | Week (starting) | Build | Go / no-go at the end |
 |---|---|---|
 | 1 (7 Dec) | Expo dev build, vision-camera, pose on a saved clip, low-rate live trigger. Save landmark JSON. | Pose under ~10 s per 3 s clip, and the trigger runs live without lag. If not, fall back to server (ADR 0002). |
