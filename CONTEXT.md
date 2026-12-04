@@ -8,8 +8,8 @@ Shared language for this project. Use these terms in code, UI copy and docs. If 
 |---|---|
 | Golfer / user | The person swinging. Not "player" in code. |
 | Lead side / trail side | Lead = side closer to the target (left for a right-hander). Trail = the other side. Use lead/trail in code, never left/right, so left-handed support is a mapping swap. |
-| Face-on | Camera faces the golfer's chest, side-on to the target line. The prototype pipeline is built for this view. |
-| Down-the-line (DTL) | Camera behind the golfer, looking along the target line. Needs different geometry for most faults. |
+| Face-on | Camera faces the golfer's chest, side-on to the target line. Planned for v1.1 (ADR 0005). |
+| Down-the-line (DTL) | Camera behind the golfer, looking along the target line. The only angle v1 supports (ADR 0005). |
 | Session | One visit to the range: many swings recorded in a row, one priority fault. |
 | Swing | One recorded motion from address to finish. |
 
